@@ -47,9 +47,8 @@ export default function Hero() {
             </Button>
             <Button 
               onClick={scrollToPortfolio}
-              variant="outline"
               size="lg"
-              className="border-2 border-white text-white hover:bg-white hover:text-gray-900 px-8 py-4 transition-all duration-300"
+              className="bg-white text-gray-900 hover:bg-gray-100 border-2 border-white px-8 py-4 transition-all duration-300"
               data-testid="button-portfolio"
             >
               <Play size={20} className="mr-2" />

@@ -9,7 +9,7 @@ export default function Services() {
       title: "Plumbing Services",
       description: "Complete plumbing solutions including installation, maintenance, and emergency repairs. From residential to commercial projects with certified professionals.",
       features: ["Pipe Installation & Repair", "Fixture Installation", "Emergency Services"],
-      image: "https://images.unsplash.com/photo-1585121215103-8ad1ce3fa0a6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
+      image: "https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
     },
     {
       icon: <Zap className="text-white text-2xl" size={24} />,
