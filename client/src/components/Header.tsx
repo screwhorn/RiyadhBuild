@@ -40,11 +40,13 @@ export default function Header() {
             >
               Home
             </button>
-            <div className="relative group">
-              <button className="text-gray-700 hover:text-primary transition-colors flex items-center">
-                Services
-              </button>
-            </div>
+            <button 
+              onClick={() => scrollToSection('services')}
+              className="text-gray-700 hover:text-primary transition-colors"
+              data-testid="nav-services"
+            >
+              Services
+            </button>
             <button 
               onClick={() => scrollToSection('portfolio')}
               className="text-gray-700 hover:text-primary transition-colors"
@@ -127,6 +129,12 @@ export default function Header() {
                 className="text-left text-gray-700 hover:text-primary transition-colors"
               >
                 Home
+              </button>
+              <button 
+                onClick={() => scrollToSection('services')}
+                className="text-left text-gray-700 hover:text-primary transition-colors"
+              >
+                Services
               </button>
               <button 
                 onClick={() => scrollToSection('portfolio')}

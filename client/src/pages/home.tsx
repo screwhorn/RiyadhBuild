@@ -2,9 +2,10 @@ import { useAuth } from "@/hooks/useAuth";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { LogOut, Building, Users, BarChart3 } from "lucide-react";
+import type { User } from "@shared/schema";
 
 export default function Home() {
-  const { user } = useAuth();
+  const { user } = useAuth() as { user: User | undefined };
 
   const handleLogout = () => {
     window.location.href = "/api/logout";
