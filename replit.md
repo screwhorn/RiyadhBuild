@@ -2,6 +2,14 @@
 
 This is a modern full-stack web application for Al-Bina Construction, a construction company based in Riyadh. The application serves as both a public-facing website showcasing the company's services (plumbing, electrical work, and transportation) and a business management portal for authenticated users. Built with a React frontend and Express.js backend, it demonstrates a complete business website with contact forms, portfolio displays, and user authentication.
 
+## Recent Changes (January 2025)
+- Fixed navigation issues: Services link now properly scrolls to services section
+- Improved View Our Work button visibility with white background and dark text
+- Fixed broken plumbing service image with working Unsplash URL
+- Added Services navigation to mobile menu
+- Resolved TypeScript errors in user authentication
+- Website is now fully functional and ready for deployment
+
 # User Preferences
 
 Preferred communication style: Simple, everyday language.
